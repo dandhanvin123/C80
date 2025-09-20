@@ -1,0 +1,23 @@
+<html>
+    <body>
+        <h1>
+            Javascript classes
+        </h1>
+        <p id="s1"></p>
+        <p id="s2"></p>
+        <script>
+            class student{
+               constructor(name,year){
+                this.name = name;
+                this.year = year;
+               }
+               age(){
+                var date = new Date();
+                return date.getFullYear() - this.year;
+               }
+            }
+            student1 = new student("Dhanvin",2013);
+            document.getElementById("s1").innerHTML = " My name is " + student1.name + " I am born in " + student1.year + " My age is " + student1.age();
+        </script>
+    </body>
+</html>
